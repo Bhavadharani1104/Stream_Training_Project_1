@@ -1,0 +1,13 @@
+{
+    "workbench.colorTheme": "Visual Studio Dark",
+    "editor.quickSuggestions": { "other": true, "comments": false, "strings": false },
+    "editor.quickSuggestionsDelay": 50,
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.inlineSuggest.enabled": true,
+    "editor.acceptSuggestionOnEnter": "on",
+    "editor.suggest.showWords": true,
+    "editor.suggest.localityBonus": true,
+    "editor.suggestSelection": "recentlyUsedByPrefix",
+    "editor.suggest.shareSuggestSelections": true,
+    "workbench.editor.enablePreview": false
+}
